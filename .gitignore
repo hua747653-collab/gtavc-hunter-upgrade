@@ -1,0 +1,12 @@
+# Build artifacts
+build/
+*.asi
+*.dll
+*.o
+*.obj
+*.log
+
+# Local IDE / editor files
+.vscode/
+.vs/
+*.user
