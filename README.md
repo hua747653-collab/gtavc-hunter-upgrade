@@ -6,6 +6,20 @@ Lightweight, single-purpose `.asi` plugin for **Grand Theft Auto: Vice City (PC 
 
 ---
 
+## One-Prompt Auto Setup (复制给你的 AI Agent 一键自动配置)
+
+> 把下面这段**极简提示词**直接复制给你的 AI Agent（如 Antigravity、Claude Code、Cursor 等），它会自动帮你查找游戏目录、下载并部署插件与配置：
+
+```text
+请帮我自动配置 GitHub 仓库 https://github.com/hua747653-collab/gtavc-hunter-upgrade 到我的 GTA Vice City v1.0 US：
+1. 自动查找我的 gta-vc.exe 路径，没找到再问我；
+2. 确认游戏目录有 ASI Loader（如 dinput8.dll / vorbisFile.dll），缺少的话提醒我；
+3. 从最新 Release 下载 HunterUpgrade.asi 和 HunterUpgrade.ini，放到游戏 scripts/ 目录（没有就创建）；
+4. 告诉我已部署完成，以及进游戏后如何查看 scripts/HunterUpgrade.log 确认生效。
+```
+
+---
+
 ## Why Vanilla Hunter MG Feels Weak & Inaccurate / 原版痛点
 
 Verified directly against `gta-vc.exe` (1.0 US, MD5 `2BDFF005CDFAF63FA7C71C1DB9274AD6`):
